@@ -1,0 +1,7 @@
+Welcome to the TheInsight-Africa wiki!
+The African "Hidden" Library: Beyond the Pyramids of Giza
+When we think of ancient African knowledge, our minds often jump to the awe-inspiring pyramids of Egypt. While their grandeur is undeniable, they represent just one chapter in a much larger story. A different kind of wonder, one built not of stone but of parchment and thought, lies hidden in plain sight across the continent: Africa's vast, and often overlooked, tradition of intellectual and literary centers.
+
+From the manuscripts of Timbuktu to the libraries of Ethiopia, Africa was a continent of thinkers, scholars, and writers long before the arrival of colonial powers. These texts, written in various scripts and languages, cover everything from astronomy and mathematics to medicine and philosophy. They tell a story of a continent deeply engaged in the global exchange of ideas, contributing its own unique voice to the human story.
+
+The challenge today is not just to preserve these documents but to change the narrative. The "African dark ages" is a colonial-era myth designed to justify domination. By shining a light on these forgotten libraries, we reveal a vibrant intellectual past and reclaim a rightful place in the world’s history of innovation and discovery.
